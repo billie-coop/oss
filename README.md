@@ -53,6 +53,4 @@ Tools we use ourselves, put out in case they're useful to someone else.
 - [hereabouts](https://github.com/billie-coop/hereabouts): internationalization for JavaScript and TypeScript, built on Unicode CLDR.
 - [seaq](https://github.com/billie-coop/seaq): text search for JavaScript.
 - [serenity-now](https://github.com/billie-coop/serenity-now): a sanity checker for TypeScript monorepos.
-- Coming, not yet public:
-  - nadia: a GPU UI framework for Zig apps.
-  - space-elevator: App Store and Google Play listings kept as files, with a diff before every write and one ship command.
+Coming soon: nadia, a GPU UI framework for Zig apps; space-elevator, App Store and Google Play listings kept as files, with a diff before every write and one ship command.
