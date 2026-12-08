@@ -16,7 +16,18 @@ The standard stack for Billie Co-op's open-source repos. When the stack changes,
 | Zig | Zig pinned by mise, `zig build test` and `zig fmt --check`; a release is a git tag |
 
 - New repos start on Oxlint and Oxfmt; existing repos keep Biome until Oxfmt reaches 1.0.
-- The shared release workflow goes in `billie-coop/.github`, one copy every repo calls.
+
+## Publishing
+
+Every npm package publishes the same way, with the same steps. A repo's `release.yml` differs only in the package's name and folder.
+
+1. Bump the version in the package's `package.json` in a pull request, with its `CHANGELOG.md` entry, and merge it to `main`.
+2. Run the Release workflow by hand from `main`, as a dry run (the default).
+3. Run it again with dry run unticked.
+
+The workflow refuses to run off `main` or for a version that's already tagged or on npm. It runs `verify`, packs with Bun, and publishes the tarball with npm trusted publishing and provenance: prereleases to `next`, the rest to `latest`. Then it tags `v<version>` and makes a GitHub release.
+
+When a repo's `release.yml` changes, every repo's changes with it. Once `billie-coop/.github` exists, the workflow moves there as one copy every repo calls.
 
 ## A new repo
 
