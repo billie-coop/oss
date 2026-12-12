@@ -70,14 +70,21 @@ Every repo has the same scripts:
 
 Each package builds with `"build": "vp pack"`. Zig parts add `"test:zig": "zig build test"`, so `verify` covers both.
 
+## Agents and pull requests
+
+- Run Bun through mise, with mise activated or as `mise x -- bun …`: a global Bun can be the wrong version.
+- PR screenshots are PR attachments, uploaded with `gh pr edit --attach` and laid out in a before/after table. Never commit them (no `.github/pr-screenshots` or similar).
+
 ## Repos
 
 Tools we use ourselves, put out in case they're useful to someone else.
 
-- [charlotte](https://github.com/billie-coop/charlotte): versions, tags and changelogs per product in a monorepo, from change files, and the deploys that ship them.
-- [hereabouts](https://github.com/billie-coop/hereabouts): internationalization for JavaScript and TypeScript, built on Unicode CLDR.
-- [seaq](https://github.com/billie-coop/seaq): text search for JavaScript.
-- [serenity-now](https://github.com/billie-coop/serenity-now): a sanity checker for TypeScript monorepos.
-- [space-elevator](https://github.com/billie-coop/space-elevator): App Store and Google Play listings kept as files, with a diff before every write and one ship command.
+- [charlotte](https://billie-coop.github.io/charlotte/): versions, tags and changelogs per product in a monorepo, from change files, and the deploys that ship them.
+- [space-elevator](https://billie-coop.github.io/space-elevator/): App Store and Google Play listings kept as files, with a diff before every write and one ship command.
+- [serenity-now](https://billie-coop.github.io/serenity-now/): a sanity checker for TypeScript monorepos.
+- [hereabouts](https://billie-coop.github.io/hereabouts/): internationalization for JavaScript and TypeScript, built on Unicode CLDR.
+- [seaq](https://billie-coop.github.io/seaq/): text search for JavaScript.
+
+The list is in the same order as the footer on every co-op site. The code is at `github.com/billie-coop/<name>`.
 
 Coming soon: nadia, a GPU UI framework for Zig apps.
