@@ -15,7 +15,7 @@ The standard stack for Billie Co-op's open-source repos. When the stack changes,
 | Docs | A Vite and React site on GitHub Pages, deployed with each release; TypeDoc where API reference matters |
 | Zig | Zig pinned by mise, `zig build test` and `zig fmt --check`; a release is a tag cut by charlotte, with the version in `build.zig.zon` |
 
-- New repos start on Oxlint and Oxfmt; existing repos keep Biome until Oxfmt reaches 1.0.
+- Every repo lints and formats with `vp check`. [Biome](https://biomejs.dev) is excellent, and served seaq, serenity-now and hereabouts well; we're consolidating on one stack to see how it goes.
 
 ## Releasing
 
