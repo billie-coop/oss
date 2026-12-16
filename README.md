@@ -16,6 +16,8 @@ The standard stack for Billie Co-op's open-source repos. When the stack changes,
 | Zig | Zig pinned by mise, `zig build test` and `zig fmt --check`; a release is a tag cut by charlotte, with the version in `build.zig.zon` |
 
 - Every repo lints and formats with `vp check`. [Biome](https://biomejs.dev) is excellent, and served seaq, serenity-now and hereabouts well; we're consolidating on one stack to see how it goes.
+- One code style, set in each repo's `vite.config.ts`: tabs, double quotes, lines up to 100 characters. Tabs let each reader pick their own indent width; double quotes match JSON and the formatter's default; 100 leaves room for Effect-style TypeScript.
+- A repo-wide reformat goes in a pull request of its own, and its commit on `main` is listed in `.git-blame-ignore-revs`, so `git blame` and GitHub's blame skip it.
 
 ## Releasing
 
