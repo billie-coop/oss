@@ -21,7 +21,7 @@ The standard stack for Billie Co-op's open-source repos. When the stack changes,
   - **Double quotes:** the same as JSON, and the formatter's default.
   - **Semicolons:** no surprises from automatic semicolon insertion.
   - **Trailing commas:** adding or moving a line changes only that line in the diff.
-  - **Lines up to 100 characters:** room for Effect-style TypeScript without constant wrapping.
+  - **Lines up to 80 characters:** the formatter's default, so calls, arrays and ternaries split onto lines of their own instead of being packed together.
 - A repo-wide reformat goes in a pull request of its own, and its commit on `main` is listed in `.git-blame-ignore-revs`, so `git blame` and GitHub's blame skip it.
 
 ## Releasing
